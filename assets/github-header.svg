@@ -1,23 +1,238 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
-<title id="title">Ashandth Uthayashankar — Software Engineering</title>
-<desc id="desc">Build. Teach. Create. React, TypeScript, and API integration.</desc>
-<defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070b19"/><stop offset=".56" stop-color="#102d49"/><stop offset="1" stop-color="#0a4254"/></linearGradient>
- <linearGradient id="accent" x1="0" x2="1"><stop offset="0" stop-color="#67e8f9"/><stop offset="1" stop-color="#60a5fa"/></linearGradient>
- <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M44 0H0V44" fill="none" stroke="#a5f3fc" stroke-opacity=".09" stroke-width="1"/></pattern>
- <filter id="glow"><feGaussianBlur stdDeviation="35"/></filter>
-</defs>
-<rect width="1200" height="300" rx="18" fill="url(#bg)"/>
-<rect width="1200" height="300" rx="18" fill="url(#grid)"/>
-<circle cx="1050" cy="110" r="125" fill="#22d3ee" opacity=".14" filter="url(#glow)"/>
-<circle cx="110" cy="260" r="110" fill="#2563eb" opacity=".18" filter="url(#glow)"/>
-<path d="M920 0 770 300 M1000 0 850 300 M1080 0 930 300" stroke="#67e8f9" stroke-opacity=".10" stroke-width="2"/>
-<rect x="62" y="50" width="182" height="28" rx="14" fill="#164e63" stroke="#22d3ee" stroke-opacity=".4"/>
-<text x="153" y="69" fill="#a5f3fc" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="700" letter-spacing="2" text-anchor="middle">HELLO, I'M</text>
-<text x="62" y="143" fill="#ffffff" font-family="Arial,Helvetica,sans-serif" font-size="53" font-weight="800" letter-spacing="-1.3">ASHANDTH</text>
-<text x="62" y="201" fill="url(#accent)" font-family="Arial,Helvetica,sans-serif" font-size="53" font-weight="800" letter-spacing="-1.3">UTHAYASHANKAR</text>
-<rect x="62" y="222" width="495" height="2" fill="#22d3ee" opacity=".55"/>
-<text x="62" y="252" fill="#d4e8f5" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="500">Software Engineering  •  React &amp; TypeScript  •  API Integration</text>
-<path d="M1040 92h48l23 41-23 41h-48l-23-41z" fill="none" stroke="#67e8f9" stroke-width="3" opacity=".7"/>
-<path d="M1053 116l-15 17 15 17m22-34 15 17-15 17" fill="none" stroke="#a5f3fc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200"
+     height="300"
+     viewBox="0 0 1200 300"
+     role="img"
+     aria-labelledby="title desc">
+
+  <title id="title">
+    Ashandth Uthayashankar — Software and Systems Engineering
+  </title>
+
+  <desc id="desc">
+    Build. Teach. Create. Software Engineering, Distributed Systems,
+    Artificial Intelligence and Robotics. PROJECT ASCEND.
+  </desc>
+
+  <defs>
+
+    <!-- Premium Navy and Teal Background -->
+
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070B19"/>
+      <stop offset=".55" stop-color="#102D49"/>
+      <stop offset="1" stop-color="#0A4254"/>
+    </linearGradient>
+
+    <!-- Cyan to Electric Blue Typography -->
+
+    <linearGradient id="accent" x1="0" x2="1">
+      <stop offset="0" stop-color="#67E8F9"/>
+      <stop offset=".5" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#60A5FA"/>
+    </linearGradient>
+
+    <!-- Engineering Grid -->
+
+    <pattern id="grid"
+             width="40"
+             height="40"
+             patternUnits="userSpaceOnUse">
+
+      <path d="M40 0H0V40"
+            fill="none"
+            stroke="#A5F3FC"
+            stroke-opacity=".09"
+            stroke-width="1"/>
+
+    </pattern>
+
+    <!-- Atmospheric Lighting -->
+
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="40"/>
+    </filter>
+
+    <!-- Rounded Canvas Boundary -->
+
+    <clipPath id="canvas">
+      <rect width="1200" height="300" rx="18"/>
+    </clipPath>
+
+  </defs>
+
+  <g clip-path="url(#canvas)">
+
+    <!-- Background -->
+
+    <rect width="1200"
+          height="300"
+          fill="url(#bg)"/>
+
+    <rect width="1200"
+          height="300"
+          fill="url(#grid)"/>
+
+    <!-- Atmospheric Cyan Lighting -->
+
+    <circle cx="1050"
+            cy="110"
+            r="145"
+            fill="#22D3EE"
+            opacity=".17"
+            filter="url(#glow)"/>
+
+    <circle cx="110"
+            cy="260"
+            r="130"
+            fill="#2563EB"
+            opacity=".20"
+            filter="url(#glow)"/>
+
+    <!-- Architectural Lines -->
+
+    <path d="M920 0 770 300
+             M1000 0 850 300
+             M1080 0 930 300"
+          stroke="#67E8F9"
+          stroke-opacity=".12"
+          stroke-width="2"/>
+
+    <!-- Personal Brand Label -->
+
+    <rect x="60"
+          y="35"
+          width="220"
+          height="30"
+          rx="15"
+          fill="#164E63"
+          stroke="#22D3EE"
+          stroke-opacity=".6"/>
+
+    <text x="170"
+          y="55"
+          fill="#A5F3FC"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="12"
+          font-weight="700"
+          letter-spacing="2"
+          text-anchor="middle">
+      BUILD. TEACH. CREATE.
+    </text>
+
+    <!-- First Name -->
+
+    <text x="60"
+          y="130"
+          fill="#FFFFFF"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="56"
+          font-weight="800"
+          letter-spacing="-1.5">
+      ASHANDTH
+    </text>
+
+    <!-- Surname -->
+
+    <text x="60"
+          y="191"
+          fill="url(#accent)"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="56"
+          font-weight="800"
+          letter-spacing="-1.5">
+      UTHAYASHANKAR
+    </text>
+
+    <!-- Accent Divider -->
+
+    <rect x="60"
+          y="209"
+          width="730"
+          height="2"
+          fill="#22D3EE"
+          opacity=".65"/>
+
+    <!-- Professional Identity -->
+
+    <text x="60"
+          y="239"
+          fill="#E2E8F0"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="20"
+          font-weight="500">
+      Software Engineering • Distributed Systems • AI &amp; Robotics
+    </text>
+
+    <!-- Personal Mission -->
+
+    <text x="60"
+          y="272"
+          fill="#67E8F9"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="12"
+          font-weight="600"
+          letter-spacing="3">
+      ENGINEERING IDEAS INTO REALITY
+    </text>
+
+    <!-- Engineering Hexagon -->
+
+    <path d="M1010 70
+             H1080
+             L1115 130
+             L1080 190
+             H1010
+             L975 130
+             Z"
+          fill="#0A4254"
+          fill-opacity=".60"
+          stroke="#67E8F9"
+          stroke-width="2.5"/>
+
+    <!-- Code Symbol -->
+
+    <path d="M1024 111
+             L1004 130
+             L1024 149
+
+             M1067 111
+             L1087 130
+             L1067 149
+
+             M1055 104
+             L1036 156"
+          fill="none"
+          stroke="#A5F3FC"
+          stroke-width="4"
+          stroke-linecap="round"
+          stroke-linejoin="round"/>
+
+    <!-- PROJECT ASCEND Branding -->
+
+    <text x="1045"
+          y="224"
+          fill="#67E8F9"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="15"
+          font-weight="700"
+          letter-spacing="3"
+          text-anchor="middle">
+      PROJECT ASCEND
+    </text>
+
+    <text x="1045"
+          y="246"
+          fill="#94A3B8"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="10"
+          font-weight="500"
+          letter-spacing="1.4"
+          text-anchor="middle">
+      INDEPENDENT ENGINEERING
+    </text>
+
+  </g>
+
 </svg>
