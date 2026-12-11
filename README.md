@@ -7,7 +7,7 @@ PROJECT ASCEND | Build. Teach. Create.
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:070B19,50:123A5C,100:06B6D4&text=ASHANDTH%20UTHAYASHANKAR&fontSize=35&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Engineering%20%7C%20Distributed%20Systems%20%7C%20AI%20%26%20Robotics&descSize=15&descAlignY=58&animation=fadeIn" alt="Ashandth Uthayashankar - Software and Systems Engineering" />
+<img width="100%" src="./assets/github-header.svg" alt="Ashandth Uthayashankar — Software and Systems Engineering" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=1000&color=06B6D4&center=true&vCenter=true&width=850&lines=Build.+Teach.+Create.;Software+%26+Systems+Engineering;Distributed+Systems+%26+Infrastructure;Artificial+Intelligence+%26+Robotics;Engineering+Ideas+Into+Reality" alt="Engineering interests" />
 
