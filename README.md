@@ -1,4 +1,3 @@
-
 <!--
 Ashandth Uthayashankar
 GitHub Professional Profile
@@ -15,9 +14,9 @@ PROJECT ASCEND | Build. Teach. Create.
 
 **Engineering thoughtful software, intelligent systems and meaningful digital experiences.**
 
-[![Portfolio](https://img.shields.io/badge/EXPLORE_PORTFOLIO-06B6D4?style=for-the-badge&logo=vercel&logoColor=white)](https://final-portfolio-lac-tau.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/CONNECT_ON_LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ashandth-uthayashankar-8b174224b)
-[![Email](https://img.shields.io/badge/LET'S_TALK-0F172A?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ashandth0309@gmail.com)
+[![Portfolio](https://img.shields.io/badge/EXPLORE_PORTFOLIO-06B6D4?style=for-the-badge&logo=vercel&logoColor=white)](https://ashandth.com/)
+[![LinkedIn](https://img.shields.io/badge/CONNECT_ON_LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashandth-uthayashankar-8b174224b/)
+[![Email](https://img.shields.io/badge/LET'S_TALK-0F172A?style=for-the-badge)](mailto:hello@ashandth.com)
 
 ![Location](https://img.shields.io/badge/Colombo-Sri_Lanka-0F172A?style=flat-square)
 ![Education](https://img.shields.io/badge/SLIIT-Software_Engineering-123A5C?style=flat-square)
@@ -430,8 +429,7 @@ A premium hospitality website developed collaboratively with **Logendra Pirathee
 
 **Verification:** 54 automated Playwright end-to-end tests passed during the verified development cycle.
 
-**Recognition:** Second-place achievement.
-
+[Live Website](https://skshortstays.lk/) ·
 [Project Repository](https://github.com/logendrapiratheep/SK-Short-Stay)
 
 ---
@@ -499,7 +497,7 @@ A responsive business website presenting industrial tools, equipment, product ca
 
 A personal digital portfolio bringing together my engineering work, professional experience, technical education, research and creative projects.
 
-[Explore Portfolio](https://final-portfolio-lac-tau.vercel.app/) ·
+[Explore Portfolio](https://ashandth.com/) ·
 [Repository](https://github.com/ashandth0309/Final_Portfolio)
 
 ---
@@ -721,7 +719,6 @@ Specialization: Software Engineering
 | --- | --- |
 | SLASSCOM Xcellerate 2026 | Top 12 finalist — BUDDY 2.0 |
 | PAD Awards 2026 | Finalist — BUDDY 2.0 |
-| SK Short Stays | Second-place achievement |
 | U.S.–Sri Lanka Fulbright Commission | Youth Ambassador |
 | American Spaces Sri Lanka | Colombo District Youth Forum member |
 
@@ -866,10 +863,10 @@ I am interested in opportunities where I can contribute to meaningful engineerin
 
 **Software Engineering. Intelligent Systems. Continuous Learning.**
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-06B6D4?style=for-the-badge&logo=vercel&logoColor=white)](https://final-portfolio-lac-tau.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ashandth-uthayashankar-8b174224b)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-06B6D4?style=for-the-badge&logo=vercel&logoColor=white)](https://ashandth.com/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashandth-uthayashankar-8b174224b/)
 [![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ashandth0309)
-[![Email](https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ashandth0309@gmail.com)
+[![Email](https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge)](mailto:hello@ashandth.com)
 
 ### Build. Teach. Create.
 
