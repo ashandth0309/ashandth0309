@@ -647,6 +647,31 @@ The wider team research includes facial recognition, emotion detection, object l
 <tr>
 <td width="30%" valign="top">
 
+**AJAX90**
+
+Freelance Software Engineer — Part-time
+
+June 2026 – Present
+
+Remote
+
+</td>
+<td valign="top">
+
+Develop and maintain frontend and backend applications, translating business requirements into practical software features.
+
+- Full-stack feature development.
+- API development and integration.
+- Frontend and backend application enhancements.
+- Defect investigation, debugging and resolution.
+- Software testing and maintenance.
+- Integration troubleshooting and collaboration on ongoing improvements.
+
+</td>
+</tr>
+<tr>
+<td width="30%" valign="top">
+
 **Alchemy Solutions**
 
 Software Engineering Intern
