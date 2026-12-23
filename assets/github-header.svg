@@ -165,17 +165,17 @@
       Software Engineering • Distributed Systems • AI &amp; Robotics
     </text>
 
-    <!-- Personal Mission -->
+<!-- Professional Contact -->
 
-    <text x="60"
-          y="272"
-          fill="#67E8F9"
-          font-family="Arial, Helvetica, sans-serif"
-          font-size="12"
-          font-weight="600"
-          letter-spacing="3">
-      ENGINEERING IDEAS INTO REALITY
-    </text>
+<text x="60"
+      y="272"
+      fill="#67E8F9"
+      font-family="Arial, Helvetica, sans-serif"
+      font-size="16"
+      font-weight="600"
+      letter-spacing=".5">
+  ashandth.com  •  hello@ashandth.com
+</text>
 
     <!-- Engineering Hexagon -->
 
